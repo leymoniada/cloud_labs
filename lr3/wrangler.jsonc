@@ -1,0 +1,13 @@
+{
+  "name": "lr1-bikes",                  // та сама назва, що в ЛР1: адреса API не змінюється
+  "main": "src/entry.py",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["python_workers", "disable_python_external_sdk"],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "lr1-db", "database_id": "b75ec616-5eba-4dbc-b716-0e68c231810f" }
+  ],
+  // Статичні файли з теки public: GET /login віддає public/login.html, код Worker для цього не потрібен.
+  "assets": { "directory": "./public" },
+  // apiKey вебзастосунку Firebase: не секрет; з ним Firebase перевіряє ID token.
+  "vars": { "FIREBASE_API_KEY": "AIzaSyDW8qmt-CpIndyUX71WqlXEVbAQdmWGYZo" }
+}
