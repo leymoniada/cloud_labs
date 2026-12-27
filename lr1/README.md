@@ -5,7 +5,7 @@
 - Варіант: В02
 - Платформа: Cloudflare Workers, база даних Cloudflare D1
 - Мова: Python
-- Адреса API: буде додано після розгортання
+- Адреса API: https://lr1-bikes.leymoniada.workers.dev
 
 Читати може будь-хто. Запис (`POST`) лише із заголовком `Authorization: Bearer <ADMIN_TOKEN>`.
 
