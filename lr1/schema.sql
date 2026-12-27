@@ -19,3 +19,5 @@ CREATE TABLE rentals (
   minutes    INTEGER NOT NULL,                       -- тривалість, хв
   amount     REAL    NOT NULL                        -- сума, грн
 );
+-- Індекс для запиту 1: база читає лише потрібні велосипеди, а не всю таблицю.
+CREATE INDEX bikes_q1 ON bikes (kind, in_service, hourly_rate);
