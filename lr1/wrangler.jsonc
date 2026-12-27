@@ -1,0 +1,17 @@
+{
+	"name": "lr1-bikes", // назва Worker, частина адреси API
+	"main": "src/entry.py", // файл з класом Default і методом fetch
+	"compatibility_date": "2026-09-01", // версія поведінки платформи Workers
+	// python_workers вмикає Python; disable_python_external_sdk бере вбудований модуль workers
+	"compatibility_flags": [
+		"python_workers",
+		"disable_python_external_sdk"
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lr1-db",
+			"database_id": "b75ec616-5eba-4dbc-b716-0e68c231810f"
+		}
+	]
+}
